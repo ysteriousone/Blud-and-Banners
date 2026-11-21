@@ -7,7 +7,7 @@ focus_tree = {
 
         modifier = 
             add = 10
-            tag = CHI # this tag may be changed
+            tag = KMT # this tag may be changed
 
     }
  
