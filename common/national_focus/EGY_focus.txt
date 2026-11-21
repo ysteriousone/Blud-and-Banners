@@ -3,7 +3,7 @@ focus_tree = {
     id = Egypt_focus_tree
     
     country = { 
-        factor = 300
+        factor = 0
 
         modifier = 
             add = 10
