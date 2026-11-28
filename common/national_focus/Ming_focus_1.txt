@@ -144,6 +144,7 @@ focus_tree = {
 		prerequisite = { focus = MNG_focus_authorize_surprise_raids }
 		completion_reward = {
 			add_political_power = 75
+            load_focus_tree = Ming_focus_2
 		}
 	}
 
