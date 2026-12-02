@@ -1,0 +1,207 @@
+focus_tree = {
+    id = Congo_focus_tree
+    default = no
+    country = {
+        factor = 0
+        modifier = {
+            add = 1000
+            tag = KON
+        }
+    }
+    continuous_focus_position = { x = 34 y = 942 }
+
+    focus = {
+        id = KON_Reign_of_Mawatu
+        icon = GFX_focus_chi_army_reform
+        x = 10
+        y = 0
+        cost = 4
+        completion_reward = {
+          add_political_power = 10
+            
+            army_experience = 50
+            air_experience = 50
+            navy_experience = 50
+		}
+		 }
+
+    focus = {
+        id = KON_develop_Economy
+        icon = GFX_focus_AST_owen_gun
+        x = 10
+        y = 1
+        cost = 10
+        prerequisite = { focus = KON_Reign_of_Mawatu }
+        completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+	
+    focus = {
+        id = KON_Agriculture_Focus
+        icon = GFX_focus_AST_owen_gun
+        x = 8
+        y = 2
+        cost = 10
+        prerequisite = { focus = KON_develop_Economy }
+		mutually_exclusive = {
+		focus = KON_Industrial_focus
+		 }
+        completion_reward = {
+					295 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    focus = {
+        id = KON_Develop_the_Farmland
+        icon = GFX_focus_AST_owen_gun
+        x = 8
+        y = 3
+        cost = 6
+        prerequisite = { focus = KON_Agriculture_Focus }
+        completion_reward = {
+					random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+	
+    focus = {
+        id = KON_Provide_farmer_aid
+        icon = GFX_focus_AST_owen_gun
+        x = 8
+        y = 4
+        cost = 6
+        prerequisite = { focus = KON_Agriculture_Focus }
+        completion_reward = {
+
+			}
+        ai_will_do = {
+            factor = 1
+        }
+    }
+	
+    focus = {
+        id = KON_Industrial_focus
+        icon = GFX_focus_AST_owen_gun
+        x = 12
+        y = 2
+        cost = 10
+        prerequisite = { focus = KON_develop_Economy }
+		mutually_exclusive = {
+		focus = KON_Agriculture_Focus
+		 }
+        completion_reward = {
+					295 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+	
+    focus = {
+        id = KON_Develop_Factories
+        icon = GFX_focus_AST_owen_gun
+        x = 12
+        y = 3
+        cost = 7
+        prerequisite = { focus = KON_develop_Economy }
+        completion_reward = {
+					295 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = no
+				}
+			}
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+	
+    focus = {
+        id = KON_Improved_Factory_Conditions
+        icon = GFX_focus_AST_owen_gun
+        x = 12
+        y = 4
+        cost = 7
+        prerequisite = { focus = KON_Develop_Factories }
+        completion_reward = {
+			}
+        
+        ai_will_do = {
+            factor = 1
+        }
+}
+
+    focus = {
+        id = KON_Were_Ready
+        icon = GFX_focus_AST_owen_gun
+        x = 10
+        y = 5
+        cost = 7
+        prerequisite = { focus = KON_Improved_Factory_Conditions
+                         focus = KON_Provide_farmer_aid		}
+        completion_reward = {
+			}
+        
+        ai_will_do = {
+            factor = 1
+        }
+}
+
+    focus = {
+        id = KON_Kongo_unification
+        icon = GFX_focus_AST_owen_gun
+        x = 10
+        y = 6
+        cost = 7
+        prerequisite = { focus = KON_Were_Ready }
+        completion_reward = {
+		declare_war_on = {
+		target = KAT
+		type = annex_everything
+		 }
+		declare_war_on = {
+		target = COG
+		type = annex_everything
+		 }
+			}
+        
+        ai_will_do = {
+            factor = 1
+        }
+}
+
+ }
