@@ -1,0 +1,155 @@
+focus_tree = {
+	id = Ming_focus_1
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = MIN
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 50 y = 2000 }
+
+	focus = {
+		id = MIN_focus_Resolve_the_crisis_of_1934
+		icon = GFX_goal_unknown
+		x = 4
+		y = 0
+		cost = 5
+		completion_reward = {
+			country_event = { id = ming_event_ns.1 }
+		}
+	}
+
+	focus = {
+		id = MIN_focus_strenghten_xhu_yuxung
+		icon = GFX_goal_unknown
+		relative_position_id = MIN_focus_Resolve_the_crisis_of_1934
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_Resolve_the_crisis_of_1934 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = MIN_focus_anti_corruption_efforts
+		icon = GFX_goal_unknown
+		relative_position_id = MIN_focus_strenghten_xhu_yuxung
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_strenghten_xhu_yuxung }
+		completion_reward = {
+			add_stability = 0.10
+		}
+	}
+
+	focus = {
+		id = MIN_focus_ensure_loyalty_of_political_officers
+		icon = GFX_focus_generic_military_mission
+		relative_position_id = MIN_focus_anti_corruption_efforts
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_anti_corruption_efforts }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = MIN_focus_establish_the_secret_police
+		icon = GFX_focus_generic_secret_service_agency
+		relative_position_id = MIN_focus_ensure_loyalty_of_political_officers
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_ensure_loyalty_of_political_officers }
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+					has_intelligence_agency = no
+				}
+				create_intelligence_agency = yes
+			}
+			else = {
+				add_political_power = 50
+				add_stability = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = MIN_focus_root_out_nepotism
+		icon = GFX_focus_ARG_crackdown_on_corruption
+		relative_position_id = MIN_focus_anti_corruption_efforts
+		x = -2
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_anti_corruption_efforts }
+		completion_reward = {
+			country_event = { id = ming_event_ns.2 }
+		}
+	}
+
+	focus = {
+		id = MIN_focus_reform_the_governement_entrance_exams
+		icon = GFX_focus_generic_education
+		relative_position_id = MIN_focus_root_out_nepotism
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_root_out_nepotism }
+		completion_reward = {
+			add_stability = 0.10
+		}
+	}
+
+	focus = {
+		id = MIN_focus_dangers_of_the_kuomintang
+		icon = GFX_focus_generic_attack_kuomintang
+		relative_position_id = MIN_focus_reform_the_governement_entrance_exams
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_establish_the_secret_police }
+		prerequisite = { focus = MIN_focus_reform_the_governement_entrance_exams }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = MIN_focus_authorize_surprise_raids
+		icon = GFX_goal_unknown
+		relative_position_id = MIN_focus_dangers_of_the_kuomintang
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_dangers_of_the_kuomintang }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = MIN_focus_commence_loyalty_tests
+		icon = GFX_goal_unknown
+		relative_position_id = MIN_focus_authorize_surprise_raids
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = MIN_focus_authorize_surprise_raids }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+}

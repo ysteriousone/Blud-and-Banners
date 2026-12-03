@@ -1,0 +1,46 @@
+focus_tree = {
+    id = Egypt_focus.txt
+    default = no
+    country = {
+        factor = 0
+        modifier = {
+            add = 1000
+            tag = EGY
+        }
+        modifier = add
+    }
+    continuous_focus_position = { x = 34 y = 942 }
+
+    focus = {
+        id = EGY_fuad_is_dead
+        icon = GFX_focus_SWE_neither_death_nor_dishonor
+        x = 20
+        y = 0
+        cost = 10
+        cancel_if_invalid = no
+        completion_reward = {
+            add_stability = -0.10
+            country_event = {
+                id = king_fuad_is_dead.1
+                days = 1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = EGY_what_now
+        icon = GFX_goal_unknown
+        x = 20
+        y = 1
+        cost = 10
+        completion_reward = {
+            add_political_power = 100
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}

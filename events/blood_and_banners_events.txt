@@ -1,0 +1,20 @@
+add_namespace = king_fuad_is_dead
+
+country_event = {
+    id = king_fuad_is_dead.1
+    title = king_fuad_is_dead.1.t
+    desc = king_fuad_is_dead.1.d
+    picture = GFX_report_event_europe_funeral
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = {
+        has_completed_focus = EGY_fuad_is_dead
+    }
+    option = {
+        name = king_fuad_is_dead.1.a
+        ai_chance = {
+            factor = 1
+        }
+        add_political_power = 25
+    }
+}

@@ -1,0 +1,19 @@
+state = {
+    id = 390
+    name = STATE_390
+    manpower = 1892849
+    state_category = rural
+    history = {
+        owner = BFC
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 3
+        }
+        add_core_of = USA
+        victory_points = { 1747 10 }
+        add_core_of = SIO
+        add_core_of = BFC
+    }
+    provinces = { 1747 1875 3750 4839 7745 7771 4820 10587 }
+    local_supplies = 0.0
+}

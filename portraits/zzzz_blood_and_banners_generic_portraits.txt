@@ -1,0 +1,1391 @@
+ADE = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+APA = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+BFC = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+BHC = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+BUR = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+CAD = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+CHE = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+CIR = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+CMS = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+COM = {
+	army = {
+		male = { "GFX_Portrait_europe_generic_land_6" "GFX_portrait_europe_generic_land_7" "GFX_portrait_europe_generic_land_8" }
+	}
+	navy = {
+		male = { "GFX_portrait_europe_generic_navy_4" "GFX_portrait_europe_generic_navy_5" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+		democratic = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+		fascism = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+		neutrality = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+	}
+}
+
+CRE = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+DAK = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+EQU = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+FAE = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+FFK = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+GUJ = {
+	army = {
+		male = { "GFX_Portrait_europe_generic_land_6" "GFX_portrait_europe_generic_land_7" "GFX_portrait_europe_generic_land_8" }
+	}
+	navy = {
+		male = { "GFX_portrait_europe_generic_navy_4" "GFX_portrait_europe_generic_navy_5" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+		democratic = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+		fascism = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+		neutrality = {
+			male = { "GFX_portrait_europe_generic_4" "GFX_portrait_europe_generic_5" "GFX_portrait_europe_generic_6" "GFX_Portrait_europe_generic_7" "GFX_portrait_europe_generic_8" }
+		}
+	}
+}
+
+HUR = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+JBL = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+KAN = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+KMT = {
+	army = {
+		male = { "GFX_portrait_asia_generic_land_6" }
+	}
+	navy = {
+		male = { "GFX_portrait_asia_generic_navy_4" }
+	}
+	political = {
+		communism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		democratic = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		fascism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		neutrality = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+	}
+}
+
+KOK = {
+	army = {
+		male = { "GFX_Portrait_Arabia_Generic_land_1" "GFX_Portrait_Arabia_Generic_land_2" "GFX_Portrait_Arabia_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Arabia_Generic_navy_1" "GFX_Portrait_Arabia_Generic_navy_2" "GFX_Portrait_Arabia_Generic_navy_3" }
+	}
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Arabia_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Arabia_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Arabia_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Arabia_Generic_3" }
+		}
+	}
+}
+
+KON = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+MAH = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+MAR = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+MIN = {
+	army = {
+		male = { "GFX_portrait_asia_generic_land_6" }
+	}
+	navy = {
+		male = { "GFX_portrait_asia_generic_navy_4" }
+	}
+	political = {
+		communism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		democratic = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		fascism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		neutrality = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+	}
+}
+
+MPF = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+MSA = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+MUG = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+NAJ = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+NWC = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+NZA = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+ORI = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+OSA = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+PRI = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+QIN = {
+	army = {
+		male = { "GFX_portrait_asia_generic_land_6" }
+	}
+	navy = {
+		male = { "GFX_portrait_asia_generic_navy_4" }
+	}
+	political = {
+		communism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		democratic = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		fascism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		neutrality = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+	}
+}
+
+SEM = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+SHO = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+SIO = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+TIK = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+TPT = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+TRP = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+TUA = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+USC = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+UTE = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+UTI = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+WAD = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+WIC = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+
+XMZ = {
+	army = {
+		male = { "GFX_portrait_asia_generic_land_6" }
+	}
+	navy = {
+		male = { "GFX_portrait_asia_generic_navy_4" }
+	}
+	political = {
+		communism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		democratic = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		fascism = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+		neutrality = {
+			male = { "GFX_portrait_asia_generic_4" }
+		}
+	}
+}
+
+YOK = {
+	army = {
+		male = { "GFX_Portrait_Europe_Generic_land_1" "GFX_Portrait_Europe_Generic_land_2" "GFX_Portrait_Europe_Generic_land_3" }
+	}
+	navy = {
+		male = { "GFX_Portrait_Europe_Generic_navy_1" "GFX_Portrait_Europe_Generic_navy_2" "GFX_Portrait_Europe_Generic_navy_3" }
+	}
+	operative = {
+		male = { "GFX_portrait_operative_unknown" }
+		female = { "GFX_portrait_operative_unknown" }
+	}
+	male = { "GFX_portrait_unknown" }
+	female = { "GFX_portrait_unknown_female" }
+	political = {
+		communism = {
+			male = { "GFX_Portrait_Europe_Generic_1" }
+		}
+		democratic = {
+			male = { "GFX_Portrait_Europe_Generic_2" }
+		}
+		fascism = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+		neutrality = {
+			male = { "GFX_Portrait_Europe_Generic_3" }
+		}
+	}
+}
+

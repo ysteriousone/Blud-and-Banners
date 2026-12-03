@@ -1,0 +1,22 @@
+state = {
+    id = 388
+    name = STATE_388
+    manpower = 937605
+    state_category = rural
+    resources = {
+        tungsten = 11
+        coal = 7
+    }
+    history = {
+        owner = BFC
+        add_core_of = USA
+        buildings = {
+            infrastructure = 2
+            arms_factory = 3
+        }
+        victory_points = { 4860 1 }
+        add_core_of = BFC
+    }
+    provinces = { 1851 1854 1857 4741 4857 4860 4863 7760 7880 10593 10624 11712 12572 12585 1262 7718 10552 3769 }
+    local_supplies = 0.0
+}

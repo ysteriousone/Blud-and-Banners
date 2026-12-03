@@ -1,0 +1,28 @@
+state = {
+    id = 383
+    name = STATE_383
+    manpower = 1880998
+    resources = {
+        oil = 18
+        coal = 4
+    }
+    state_category = city
+    history = {
+        owner = SIO
+        buildings = {
+            infrastructure = 2
+            arms_factory = 1
+            industrial_complex = 1
+        }
+        add_core_of = USA
+        1939.1.1 = {
+            buildings = {
+                arms_factory = 2
+            }
+        }
+        victory_points = { 7834 1 }
+        add_core_of = SIO
+    }
+    provinces = { 1352 4757 7834 7892 12513 }
+    local_supplies = 0.0
+}

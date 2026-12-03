@@ -1,0 +1,36 @@
+state = {
+    id = 375
+    name = STATE_375
+    manpower = 10824712
+    state_category = metropolis
+    resources = {
+        oil = 218
+        aluminium = 52
+        coal = 18
+        steel = 35
+    }
+    history = {
+        owner = CAD
+        buildings = {
+            infrastructure = 5
+            industrial_complex = 12
+            air_base = 6
+            10337 = {
+                naval_base = 5
+            }
+            6785 = {
+                naval_base = 2
+            }
+            arms_factory = 6
+        }
+        add_core_of = USA
+        victory_points = { 10337 15 }
+        victory_points = { 12782 1 }
+        add_core_of = CAD
+        victory_points = { 5015 5 }
+        victory_points = { 10769 5 }
+        victory_points = { 12811 1 }
+    }
+    provinces = { 805 1500 1927 2019 2042 4884 5022 5061 6785 6798 6987 7628 10337 10504 10861 12341 12369 12410 12486 12782 12811 10769 2060 5015 1528 12313 1643 4507 }
+    local_supplies = 9.0
+}

@@ -1,0 +1,448 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            # Preserve history-selected politics before changing subject relationships.
+            ALB = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            BHC = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            BRM = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            CAM = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            CAN = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            CZE = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            INS = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            KOM = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            LAO = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            MAL = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            MNT = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            ROM = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            SER = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            SLO = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            UBD = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            VIN = {
+                set_variable = { hmb_blood_and_banners_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_blood_and_banners_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
+            ENG = {
+                set_autonomy = {
+                    target = MAL
+                    autonomy_state = autonomy_free
+                }
+                set_autonomy = {
+                    target = BRM
+                    autonomy_state = autonomy_free
+                }
+            }
+            HOL = {
+                set_autonomy = {
+                    target = INS
+                    autonomy_state = autonomy_free
+                }
+            }
+            GER = {
+                set_autonomy = {
+                    target = SLO
+                    autonomy_state = autonomy_free
+                }
+            }
+            AUS = {
+                set_autonomy = {
+                    target = ALB
+                    autonomy_state = autonomy_austro_hungarian_subject
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = BHC
+                    autonomy_state = autonomy_austro_hungarian_subject
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = CZE
+                    autonomy_state = autonomy_austro_hungarian_subject
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = MNT
+                    autonomy_state = autonomy_austro_hungarian_subject
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = SER
+                    autonomy_state = autonomy_austro_hungarian_subject
+                    freedom_level = 0
+                }
+            }
+            CHI = {
+                set_autonomy = {
+                    target = BRM
+                    autonomy_state = autonomy_colony
+                    freedom_level = 0.2
+                }
+                set_autonomy = {
+                    target = CAM
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = LAO
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = VIN
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+            }
+            ENG = {
+                set_autonomy = {
+                    target = CAN
+                    autonomy_state = autonomy_dominion
+                    freedom_level = 0.4
+                }
+            }
+            GER = {
+                set_autonomy = {
+                    target = UBD
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+            }
+            HUN = {
+                set_autonomy = {
+                    target = ROM
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = SLO
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+            }
+            SOV = {
+                set_autonomy = {
+                    target = KOM
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+            }
+            # Restore once at startup, not on daily ticks or after gameplay effects.
+            ALB = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            BHC = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            BRM = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            CAM = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            CAN = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            CZE = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            INS = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            KOM = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            LAO = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            MAL = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            MNT = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            ROM = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            SER = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            SLO = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            UBD = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+            VIN = {
+                set_politics = { ruling_party = var:hmb_blood_and_banners_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_blood_and_banners_starting_subject_popularity_0
+                    fascism = hmb_blood_and_banners_starting_subject_popularity_1
+                    communism = hmb_blood_and_banners_starting_subject_popularity_2
+                    neutrality = hmb_blood_and_banners_starting_subject_popularity_3
+                }
+                clear_variable = hmb_blood_and_banners_starting_subject_ruling
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_0
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_1
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_2
+                clear_variable = hmb_blood_and_banners_starting_subject_popularity_3
+            }
+        }
+    }
+}

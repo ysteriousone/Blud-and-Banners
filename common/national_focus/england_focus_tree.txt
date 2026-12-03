@@ -1,0 +1,106 @@
+focus_tree = {
+    id = england_focus_tree
+    default = no
+    country = {
+        factor = 0
+        modifier = {
+            add = 1000
+            tag = ENG
+        }
+    }
+    continuous_focus_position = { x = 34 y = 942 }
+
+    focus = {
+        id = ENG_commence_armed_forces_reform_plan
+        icon = GFX_focus_chi_army_reform
+        x = 16
+        y = 0
+        cost = 10
+        completion_reward = {
+            add_timed_idea = {
+                idea = ENG_national_armed_forces_reform_plan
+                days = 180
+            }
+            army_experience = 50
+            air_experience = 50
+            navy_experience = 50
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = ENG_atlantic_flight_exercises
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 13
+        y = 1
+        cost = 10
+        prerequisite = { focus = ENG_commence_armed_forces_reform_plan }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = ENG_rearm_royal_army
+        icon = GFX_focus_AST_owen_gun
+        x = 16
+        y = 1
+        cost = 10
+        prerequisite = { focus = ENG_commence_armed_forces_reform_plan }
+        completion_reward = {
+            add_building_construction = {
+                type = arms_factory
+                level = 3
+                instant_build = yes
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = ENG_return_to_sea
+        icon = GFX_focus_generic_navy_battleship2
+        x = 19
+        y = 1
+        cost = 10
+        prerequisite = { focus = ENG_commence_armed_forces_reform_plan }
+        completion_reward = {
+            add_building_construction = {
+                type = dockyard
+                level = 3
+                instant_build = yes
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = ENG_reforming_naval_command
+        icon = GFX_focus_generic_naval_invasion
+        x = 19
+        y = 2
+        cost = 10
+        prerequisite = { focus = ENG_return_to_sea }
+        select_effect = {
+            ENG_gutted_naval_command = {
+                idea = collapsing_army_ENG
+                days = 70
+            }
+        }
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = ENG_outdated_navy
+                add_idea = ENG_outdated_navy_stage_2
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}

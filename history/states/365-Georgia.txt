@@ -1,0 +1,25 @@
+state = {
+    id = 365
+    name = STATE_365
+    manpower = 2908504
+    state_category = city
+    history = {
+        owner = CHE
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 3
+            air_base = 2
+        }
+        add_core_of = USA
+        victory_points = { 12384 10 }
+        1939.1.1 = {
+            buildings = {
+                industrial_complex = 4
+            }
+        }
+        add_core_of = UTI
+        add_core_of = CHE
+    }
+    provinces = { 638 968 5090 7583 9949 9996 10394 12384 1485 }
+    local_supplies = 0.0
+}

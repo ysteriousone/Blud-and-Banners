@@ -1,0 +1,51 @@
+
+ideas = {
+    country = {
+        MIN_corrupt_nation = {
+            picture = CHI_corruption_armed_forces
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                political_power_gain = -0.10
+                political_power_cost = 0.10
+                stability_factor = -0.10
+                research_speed_factor = -0.10
+            }
+        }
+        MIN_battle_hardened_army = {
+            picture = ITA_hardened_irregular_bands
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                army_attack_factor = 0.10
+                army_core_attack_factor = 0.10
+            }
+        }
+        MIN_mimi_jingcha = {
+            picture = generic_secret_police
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                root_out_resistance_effectiveness_factor = 0.10
+                resistance_growth = -0.10
+                resistance_garrison_penetration_chance = -0.20
+                resistance_decay = -0.05
+                compliance_growth = 0.05
+            }
+        }
+        MIN_constant_sabatoge = {
+            picture = POL_the_peasants_strike
+            allowed = {
+                always = yes
+            }
+            modifier = {
+                industry_free_repair_factor = -0.30
+                required_garrison_factor = 0.10
+                resistance_damage_to_garrison = 0.20
+            }
+        }
+    }
+}
