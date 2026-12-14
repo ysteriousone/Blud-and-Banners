@@ -1,0 +1,25 @@
+add_namespace = tur_news
+
+news_event = {
+    id = tur_news.1
+    title = tur_news.1.t
+    desc = tur_news.1.d
+    picture = GFX_news_event_ottoman_empire
+
+    major = yes
+    is_triggered_only = yes
+
+    option = {
+        name = tur_news.1.a
+        trigger = {
+            tag = TUR
+        }
+    }
+
+    option = {
+        name = tur_news.1.b
+        trigger = {
+            NOT = { tag = TUR }
+        }
+    }
+}
