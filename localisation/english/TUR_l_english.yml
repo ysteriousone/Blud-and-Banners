@@ -1,4 +1,9 @@
-﻿l_english:
+l_english:
+ # Cosmetic Tags
+ TUR_ottoman: "Ottoman Empire"
+ TUR_ottoman_DEF: "the Ottoman Empire"
+ TUR_ottoman_ADJ: "Ottoman"
+
  # National Spirits (Ideas)
  TUR_islamic_government: "Islamic Government"
  TUR_islamic_government_desc: "The state's legal and political institutions have been reorganized around Islamic governance, strengthening social cohesion, ideological resolve, and national mobilization."
@@ -47,7 +52,7 @@
  TUR_focus_reconstruction_complete: "Reconstruction Complete"
  TUR_focus_reconstruction_complete_desc: "The scars of civil war have healed, and a revitalized Turkish state stands ready to look beyond its borders."
 
- # National Focuses - Expansion Branch
+ # National Focuses - Expansion & Ottoman Restoration Branch
  TUR_focus_where_to_now: "Where to Now?"
  TUR_focus_where_to_now_desc: "Having secured stability at home, we must turn our eyes toward the lost territories of our historic sphere."
  TUR_focus_retake_trabzon: "Retake Trabzon"
@@ -61,4 +66,13 @@
  TUR_focus_end_palestinian_socialism: "End Palestinian Socialism"
  TUR_focus_end_palestinian_socialism_desc: "We will intervene in the Levant to crush rival ideologies and secure Jerusalem and the Palestinian coast."
  TUR_focus_into_egypt: "Into Egypt!"
- TUR_focus_into_egypt_desc: "Controlling the Nile and the Suez Canal will cement our dominance over the Eastern Mediterranean."
+ TUR_focus_into_egypt_desc: "Controlling the Nile and the Suez Canal by force will cement our dominance over the Eastern Mediterranean."
+ TUR_focus_cooperate_with_egypt: "Cooperate with Egypt"
+ TUR_focus_cooperate_with_egypt_desc: "Rather than spill blood along the Nile, we can bind Cairo to Constantinople as a loyal protectorate."
+ TUR_focus_take_hedjaz: "Take Hedjaz"
+ TUR_focus_take_hedjaz_desc: "Reclaiming the holy cities of Mecca and Medina is essential to restoring our prestige across the Islamic world."
+ TUR_focus_revenge_on_idris: "Revenge on Idris"
+ TUR_focus_revenge_on_idris_desc: "We will cross the desert into Libya, crush Idris and his followers, and bring Tripolitania and Cyrenaica back under imperial rule."
+ TUR_focus_the_empire_restored: "The Empire Restored"
+ TUR_focus_the_empire_restored_desc: "From the Balkans to the sands of Arabia and North Africa, the banner of the House of Osman flies supreme once more."
+
