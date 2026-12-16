@@ -1,0 +1,268 @@
+focus_tree = {
+    id = france_focus_tree
+
+    country = {
+        factor = 0
+        modifier = {
+            add = 10
+            tag = FRA
+        }
+    }
+} 
+
+
+focus - {
+    id = FRA_focus_the_great_state
+    icon = GFX_focus_focus_FRA_revolution_utmost
+    x = 5
+    y = 0
+    cost = 10
+
+    ai_will_do = {
+			factor = 1000
+		}
+
+    completion_reward = {
+        add_political_power = 25
+        add_popularity = {
+            ideology = fascism
+            popularity = 0.10
+        }
+    }
+}
+
+focus = {
+    id = FRA_focus_our_great_leader
+    icon = GFX_goal_unknown
+    prerequisite = { focus = FRA_focus_the_great_state }
+    relative_position_id = FRA_focus_the_great_state
+    x = 0
+    y = 1
+    cost = 5
+
+    ai_will_do = {
+			factor = 1000
+		}
+
+    completion_reward = {
+
+    }
+}
+
+focus = {
+    id = FRA_focus_and_the_old_enemy
+    icon = GFX_focus_ger_revive_the_kaiserreich
+    prerequisite = { focus = FRA_focus_our_great_leader }
+    relative_position_id = FRA_focus_our_great_leader
+    x = 0
+    y = 1
+    cost = 5
+
+    ai_will_do = {
+			factor = 1000
+		}
+
+    completion_reward = {
+        country_event = { fra_events.1 }
+    }
+}
+
+focus = {
+    id = FRA_focus_educate_the_children
+    icon = GFX_focus_generic_education
+    prerequisite = { focus = FRA_focus_and_the_old_enemy }
+    relative_position_id = FRA_focus_and_the_old_enemy
+    x = -1
+    y = 1
+    cost = 5
+
+    ai_will_do = {
+        factor = 1000
+
+    
+    completion_reward = {
+        add_popularity = {
+            ideology = fascism
+            popularity = 0.15
+        }
+    }    
+    }
+}
+
+focus = {
+    id = FRA_focus_intensive_propaganda
+    icon = GFX_goal_unknown
+    prerequisite = { focus = FRA_focus_and_the_old_enemy }
+    relative_position_id = FRA_focus_and_the_old_enemy
+    x = 1
+    y = 1
+    cost = 5
+
+    ai_will_do = {
+        factor = 1000
+    }
+
+    completion_reward = {
+        add_political_power = 75
+    }
+}
+
+focus = {
+    id = FRA_focus_they_took_our_land
+    icon = GFX_focus_fra_le_deluge
+    prerequisite = { focus = FRA_focus_educate_the_children }
+    prerequisite = { focus = FRA_focus_intensive_propaganda }
+    relative_position_id = FRA_focus_intensive_propaganda
+    x = -1
+    y = 1
+    cost = 9
+
+    ai_will_do = {
+        factor = 1000
+    }
+
+    completion_reward = {
+        add_state_claim = 42
+        add_state_claim = 51
+    }
+}
+
+focus = {
+    id = FRA_focus_a_great_industry
+    icon = GFX_goal_unknown
+    prerequisite = { focus = FRA_focus_the_great_state }
+    relative_position_id = FRA_focus_the_great_state
+    x = 3
+    y = 1
+    cost = 5
+
+    ai_will_do = {
+        factor = 1000
+    }
+
+    completion_reward = {
+        add_timed_idea = {
+            idea = FRA_industrial_expansion_idea
+            days = 365
+        }
+    }
+}
+
+focus = {
+    id = FRA_focus_le_renouvlement_industriel
+    icon = GFX_goal_unknown
+    prerequisite = { focus = FRA_focus_a_great_industry }
+    relative_position_id = FRA_focus_a_great_industry
+    x = 0
+    y = 2
+    cost = 5
+
+    ai_will_do = {
+        factor = 1000
+    }
+
+    completion_reward = {
+
+    }
+}
+
+focus = {
+    id = FRA_focus_a_great_army
+    icon = GFX_focus_chi_army_reform
+    prerequisite = { focus = FRA_focus_the_great_state }
+    relative_position_id = FRA_focus_the_great_state
+    x = -3
+    y = 1
+    cost = 5
+
+    ai_will_do = {
+        fatcor = 1000
+
+
+
+    completion_reward = {
+        add_ideas = FRA_the_new_french_army
+    }   
+    }
+
+}
+
+focus = {
+    id = FRA_focus_a_force_to_restore_our_glory
+    icon = GFX_focus_NORDIC_com_army
+    prerequisite = { focus = FRA_focus_a_great_army }
+    relative_position_id = FRA_focus_a_great_army
+    x = 0
+    y = 2
+    cost = 5
+
+    ai_will_do = {
+        factor = 1000
+    }
+
+    completion_reward = {
+
+    }
+}
+
+focus = {
+    id = FRA_focus_strike_germany_down
+    icon = GFX_goal_unknown
+    prerequisite = { focus = FRA_focus_le_renouvlement_industriel }
+    prerequisite = { focus = FRA_focus_a_force_to_restore_our_glory }
+    relative_position_id = FRA_focus_they_took_our_land
+    x = 0
+    y = 2
+    
+     available = {
+        date > 1939.1.1
+    }
+
+    ai_will_do = {
+        factor = 1000
+    }
+
+    completion_reward = {
+        create_wargoal = {
+            type = puppet_wargoal_focus
+            target = GER
+
+        }
+    }
+}
+
+focus = {
+    id = FRA_focus_the_armee_francaise
+    icon = GFX_goal_unknown
+    x = 15
+    y = 0
+    cost = 10
+
+    completion_reward = {
+        country_event = fra_events.2
+    }
+}
+
+focus = {
+    id = FRA_focus_adapt_to_modern_warfare
+    icon = GFX_goal_generic_army_tanks
+    prerequisite = { focus = FRA_focus_the_armee_francaise }
+    relative_position_id = FRA_focus_the_armee_francaise
+    x = 0
+    y = 1
+    cost = 5
+
+    completion_reward = {
+        add_tech_bonus = {
+				name = FRA_focus_adapt_to_modern_warfare
+				bonus = 1.0
+				uses = 1
+				category = armor
+    }
+}
+
+
+
+
+    
+    
