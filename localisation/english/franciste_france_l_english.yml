@@ -1,0 +1,47 @@
+﻿l_english:
+ FRA_focus_the_great_state:0 "The Great State"
+ FRA_focus_the_great_state_desc:0 "Since the 1927 revolution, the Franciste regime has worked to erase the shame of our Great War defeat. Now we must cement total state authority."
+
+ FRA_focus_our_great_leader:0 "Our Great Leader"
+ FRA_focus_our_great_leader_desc:0 "Marcel Bucard saved France from collapse in 1927, and his iron will will guide us to vengeance."
+
+ FRA_focus_and_the_old_enemy:0 "...And the Old Enemy"
+ FRA_focus_and_the_old_enemy_desc:0 "Germany took our eastern lands after the Great War. We will never accept that defeat."
+
+ FRA_focus_educate_the_children:0 "Educate the Children"
+ FRA_focus_educate_the_children_desc:0 "A new generation raised under Franciste ideals will grow up loyal to the state and ready to avenge our defeat."
+
+ FRA_focus_intensive_propaganda:0 "Intensive Propaganda"
+ FRA_focus_intensive_propaganda_desc:0 "Through radio, press, and rallies, we will remind every Frenchman of the eastern lands stolen from us."
+
+ FRA_focus_they_took_our_land:0 "They Took Our Land"
+ FRA_focus_they_took_our_land_desc:0 "Moselland and the Rhineland were ripped from France after the Great War. We officially claim what is rightfully ours."
+
+ FRA_focus_a_great_industry:0 "A Great Industry"
+ FRA_focus_a_great_industry_desc:0 "Rebuilding from the ruin of the Great War requires state-driven factories and full industrial mobilization."
+
+ FRA_focus_le_renouvlement_industriel:0 "Le Renouvellement Industriel"
+ FRA_focus_le_renouvlement_industriel_desc:0 "Modernizing our heavy industry will ensure our new war machine never lacks weapons or supplies."
+
+ FRA_focus_a_great_army:0 "A Great Army"
+ FRA_focus_a_great_army_desc:0 "The army that lost the Great War is dead. Under Franciste command, we are forging a ruthless fighting force."
+
+ FRA_focus_a_force_to_restore_our_glory:0 "A Force to Restore Our Glory"
+ FRA_focus_a_force_to_restore_our_glory_desc:0 "Hardened by defeat and driven by revanchism, our divisions are ready to reclaim France's honor."
+
+ FRA_focus_strike_germany_down:0 "Strike Germany Down"
+ FRA_focus_strike_germany_down_desc:0 "The years of humiliation end now. On Bucard's order, we march east to crush Germany and take back our lost lands."
+
+ FRA_focus_the_armee_francaise:0 "L'Armée Française"
+ FRA_focus_the_armee_francaise_desc:0 "High Command must review the lessons of our Great War defeat and decide the future of our military."
+
+ FRA_focus_adapt_to_modern_warfare:0 "Adapt to Modern Warfare"
+ FRA_focus_adapt_to_modern_warfare_desc:0 "Static defense cost us the last war. We must embrace speed, tanks, and modern combined-arms tactics."
+
+ fra_events.1.t:0 "The Old Enemy"
+ fra_events.1.d:0 "Across the Rhine, Germany continues to hold the eastern lands taken from us in the Great War. At a massive rally in Paris, Marcel Bucard declared that the shame of our defeat will not stand forever, calling on the French people to prepare for the reckoning ahead."
+ fra_events.1.a:0 "We will reclaim what is ours!"
+
+ fra_events.2.t:0 "L'Armée Française"
+ fra_events.2.d:0 "Following the 1927 revolution, the French military was rebuilt on loyalty to the Franciste state, yet deep divisions remain over how to fight the next war. High Command has convened to assess our doctrine and prepare the army for modern conflict."
+ fra_events.2.a:0 "Reform the army for victory."
