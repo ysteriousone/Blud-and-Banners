@@ -1,0 +1,22 @@
+ideas = {
+    country = {
+        FRA_the_new_french_army = {
+            picture = generic_manpower_bonus
+
+            allowed = {
+                always = no
+            }
+
+            allowed_civil_war = {
+                always = yes
+            }
+
+            removal_cost = -1
+
+            modifier = {
+                army_attack_factor = 0.1
+                army_defence_factor = 0.1
+            }
+        }
+    }
+}
