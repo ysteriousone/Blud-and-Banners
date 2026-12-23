@@ -484,7 +484,7 @@ set_popularities = {
                 modifier = islamist_opposition
             }
         }
-        add_ideas = { limited_conscription export_focus civilian_economy TUR_kemalist_army_officers_limited_power_loyal TUR_sectarian_woes TUR_disorganised_armed_forces TUR_debt_council TUR_widespread_illiteracy_idea }
+        add_ideas = { limited_conscription export_focus civilian_economy }
         add_timed_idea = {
             idea = TUR_first_five_year_plan
             days = 837
