@@ -484,7 +484,7 @@ set_popularities = {
                 modifier = islamist_opposition
             }
         }
-        add_ideas = { limited_conscription export_focus civilian_economy }
+        add_ideas = { limited_conscription export_focus civilian_economy TUR_enemies_everywhere TUR_shattered_empire TUR_legacy_of_the_sultan }
         add_timed_idea = {
             idea = TUR_first_five_year_plan
             days = 837
