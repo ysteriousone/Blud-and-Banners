@@ -1,0 +1,108 @@
+add_namespace = Arab_events
+
+# autonomy to the tribes
+country_event = {
+	id = Arab_events.1
+	title = Arab_events.1.t 
+	desc = Arab_events.1.d
+	picture = GFX_report_event_generic_conference
+
+	is_triggered_only = yes
+
+	option = {
+		name = Arab_events.1.a 
+		add_ideas = Arab_a_tribal_state
+	}
+}
+
+# a true oasis 
+country_event = {
+	id = Arab_events.2
+	title = Arab_events.2.t
+	desc = Arab_events.2.d 
+	picture = GFX_report_event_SOV_mongolia_cavalry
+
+	is_triggered_only = yes
+
+	option = {
+		name = Arab_events.2.a
+	}
+}
+
+# officer coup generic event 
+news_event = {
+	id = Arab_events.3
+	title = Arab_events.3.t
+	desc = Arab_events.3.d 
+	picture = GFX_report_event_generic_troops_in_iraq
+
+	major = yes
+	is_triggered_only = yes 
+
+	option = {
+		name = Arab_events.3.a 
+		trigger = {
+			tag = FROM 
+		}
+	}
+
+	option = {
+		name = Arab_events.3.b
+		trigger = {
+			NOT = { tag = FROM }
+		}
+	}
+}
+
+# the first election generic event
+country_event = {
+	id = Arab_events.4
+	title = Arab_events.4.t 
+	desc = Arab_events.4.d 
+	picture = GFX_report_event_election_vote
+
+	is_triggered_only = yes 
+
+	option = {
+		name = Arab_events.4.a 
+		complete_national_focus = Arab_focus_secular_liberalism
+	}
+
+	option = {
+		name = Arab_events.4.b 
+		complete_national_focus = Arab_focus_sharia_democracy
+	}
+}
+
+# islamic education 
+country_event = {
+	id = Arab_events.5
+	title = Arab_events.5.t
+	desc = Arab_events.5.d
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes
+
+	option = {
+		name = Arab_events.5.a 
+	}
+}
+
+# A reformed legal code 
+country_event = {
+	id = Arab_events.6
+	title = Arab_events.6.t 
+	desc = Arab_events.6.d 
+	picture = GFX_report_event_generic_sign_treaty
+
+	is_triggered_only = yes 
+
+	option = {
+		name = Arab_events.6.a 
+		add_political_power = 10
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.10
+		}
+	}
+}
