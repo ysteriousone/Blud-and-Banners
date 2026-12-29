@@ -1,0 +1,93 @@
+﻿l_english:
+ ### FOCUS TREE ###
+ Arab_focus_our_proud_nation:0 "Our Proud Nation"
+ Arab_focus_our_proud_nation_desc:0 "Our people possess a rich heritage and unyielding spirit. It is time to chart our own destiny in an increasingly uncertain world."
+
+ Arab_focus_maintain_the_status_quo:0 "Maintain the Status Quo"
+ Arab_focus_maintain_the_status_quo_desc:0 "Stability and continuity are the pillars of our realm. By preserving our traditional institutions, we can shield our nation from foreign turmoil."
+
+ Arab_focus_religious_propaganda:0 "Religious Propaganda"
+ Arab_focus_religious_propaganda_desc:0 "Faith binds our society together. Utilizing religious leaders and public messaging will reinforce loyalty to the state and our timeless values."
+
+ Arab_focus_developp_royal_industry:0 "Develop Royal Industry"
+ Arab_focus_developp_royal_industry_desc:0 "Modern warfare demands modern armaments. Directing royal funds toward domestic arms manufacturing will ensure our forces are well-equipped."
+
+ Arab_focus_ensure_army_loyalty:0 "Ensure Army Loyalty"
+ Arab_focus_ensure_army_loyalty_desc:0 "A ruler is only as secure as the loyalty of their armed forces. Granting honors and privileges to key officers will guarantee their devotion."
+
+ Arab_focus_build_new_supply_hubs:0 "Build New Supply Hubs"
+ Arab_focus_build_new_supply_hubs_desc:0 "Vast deserts and rugged terrain hinder rapid deployment. Constructing new supply depots and rail links will allow our army to project power across our borders."
+
+ Arab_focus_autonomy_to_the_tribes:0 "Autonomy to the Tribes"
+ Arab_focus_autonomy_to_the_tribes_desc:0 "The tribes of the interior have long resisted centralized control. Recognizing their traditional autonomy in exchange for military levies will secure our flanks."
+
+ Arab_focus_a_true_oasis:0 "A True Oasis"
+ Arab_focus_a_true_oasis_desc:0 "While the rest of the world descends into chaos, our realm stands as a beacon of peace, tradition, and prosperity."
+
+ Arab_focus_army_coup:0 "Army Coup"
+ Arab_focus_army_coup_desc:0 "The old regime has grown stagnant and weak. Reformist officers within the military are prepared to seize power and drag our nation into the modern era."
+
+ Arab_focus_the_first_election:0 "The First Election"
+ Arab_focus_the_first_election_desc:0 "Having dismantled the old autocracy, the transitional government will now fulfill its promise and hold the nation's first free elections."
+
+ Arab_focus_secular_liberalism:0 "Secular Liberalism"
+ Arab_focus_secular_liberalism_desc:0 "By separating religion from state governance and embracing civic nationalism, we can build a modern, progressive republic."
+
+ Arab_focus_sharia_democracy:0 "Sharia Democracy"
+ Arab_focus_sharia_democracy_desc:0 "True representation must reflect the faith of the people. Our new government will blend democratic institutions with Islamic legal principles."
+
+ Arab_focus_islamic_education:0 "Islamic Education"
+ Arab_focus_islamic_education_desc:0 "Reforming our schools to harmonize religious scholarship with modern sciences will cultivate an enlightened and moral citizenry."
+
+ Arab_focus_reform_the_legal_code:0 "Reform the Legal Code"
+ Arab_focus_reform_the_legal_code_desc:0 "A fair and transparent judiciary rooted in our values will protect citizens' rights and earn lasting public trust."
+
+ Arab_focus_a_shining_democracy:0 "A Shining Democracy"
+ Arab_focus_a_shining_democracy_desc:0 "Our young republic has weathered its greatest trials and emerged as an inspiring model of liberty and faith across the region."
+
+ ### TOOLTIPS ###
+ unlocked_by_event_tt:0 "Unlocked by an upcoming event."
+ Arab_secular_victory_tt:0 "The Secular Liberal coalition takes office, ushering in sweeping constitutional reforms."
+
+ ### NATIONAL SPIRITS / IDEAS ###
+ Arab_loyal_military:0 "Loyal Military"
+ Arab_loyal_military_desc:0 "The officer corps and rank-and-file soldiers are fiercely devoted to the ruling establishment, ensuring discipline on the battlefield and order at home."
+
+ Arab_a_tribal_state:0 "Autonomous Tribal Confederations"
+ Arab_a_tribal_state_desc:0 "Regional tribes enjoy broad self-rule in exchange for furnishing skilled horsemen and warriors to the national army, though central administration remains limited."
+
+ Arab_secular_liberalism:0 "Secular Liberalism"
+ Arab_secular_liberalism_desc:0 "The government champions constitutional rights, secular governance, and civil liberties, steadily strengthening democratic institutions."
+
+ Arab_sharia_democracy:0 "Sharia Democracy"
+ Arab_sharia_democracy_desc:0 "Parliamentary governance operates within the framework of Islamic jurisprudence, granting the state strong authority while sparking occasional friction with secularists."
+
+ Arab_a_shining_democracy:0 "A Shining Democracy"
+ Arab_a_shining_democracy_desc:0 "Deeply rooted democratic norms and broad popular legitimacy make our government resilient against foreign subversion and radicalism."
+
+ ### EVENTS ###
+ Arab_events.1.t:0 "Negotiating with the tribes"
+ Arab_events.1.d:0 "Representatives from the major tribal confederations have gathered in the capital to formalize our agreement. In return for respecting their traditional grazing rights and local authority, the tribal leaders have sworn loyalty to the regime, coming to our aid in the event of a foreign conflict."
+ Arab_events.1.a:0 "May our alliance endure."
+
+ Arab_events.2.t:0 "An Oasis of Stability"
+ Arab_events.2.d:0 "Through careful diplomacy, traditional stewardship, and steady modernization, our nation has avoided the turmoil engulfing our neighbors. Trade flourishes in our markets, and peace reigns across the realm."
+ Arab_events.2.a:0 "Excellent!"
+
+ Arab_events.3.t:0 "Military Coup in [From.GetNameDef]!"
+ Arab_events.3.d:0 "Early this morning, armored columns and infantry units surrounded key government buildings in [From.Capital.GetName]. A junta of nationalist officers has declared the old government deposed, promising sweeping reforms to restore national strength."
+ Arab_events.3.a:0 "A new dawn begins today."
+ Arab_events.3.b:0 "Another regime falls to the military."
+
+ Arab_events.4.t:0 "The First National Elections"
+ Arab_events.4.d:0 "Citizens across [Root.GetNameDef] have cast their ballots in the country's first open parliamentary election. Two major movements dominate the newly elected assembly: a coalition of secular liberals advocating Western-style constitutionalism, and an Islamist democratic bloc calling for governance guided by Sharia.\nTensions are high between these two blocks, and this election will decide the way our country is governed for the coming years.\n\nThe votes have been counted, and it seems the people have elected..."
+ Arab_events.4.a:0 "The secularists!"
+ Arab_events.4.b:0 "the Sharia Democrats!"
+
+ Arab_events.5.t:0 "The New Curriculum"
+ Arab_events.5.d:0 "The Ministry of Education has unveiled a modernized curriculum combining classical Islamic scholarship with mathematics, engineering, and civic studies. Religious scholars and educators alike have praised the initiative as a bridge between heritage and progress."
+ Arab_events.5.a:0 "Knowledge is the foundation of strength."
+
+ Arab_events.6.t:0 "Promulgation of the Reformed Legal Code"
+ Arab_events.6.d:0 "After months of deliberation by jurists, scholars, and parliamentarians, a unified legal code has been formally enacted. By clarifying property rights, judicial procedures, and civic protections, the reform has earned widespread praise from the public."
+ Arab_events.6.a:0 "Justice prevails across the land."
