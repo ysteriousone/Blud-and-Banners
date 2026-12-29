@@ -8,8 +8,7 @@ focus_tree = {
 			add = 10
 			OR = {
 				tag = IRQ
-				tag = SYR
-				tag = SAU 
+				tag = SYR 
 				tag = YEM
 				tag = OMA 
 				tag = PAL 
@@ -20,6 +19,8 @@ focus_tree = {
 				tag = TUN 
 				tag = MOR 
 				tag = KUW
+				tag = QAT
+				tag = BAH
 			}
 		}
 	}
