@@ -1,0 +1,388 @@
+focus_tree = {
+	id = Arab_shared_focus_tree
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			OR = {
+				tag = IRQ
+				tag = SYR
+				tag = SAU 
+				tag = YEM
+				tag = OMA 
+				tag = PAL 
+				tag = EGY 
+				tag = LBA
+				tag = TRP 
+				tag = ALG 
+				tag = TUN 
+				tag = MOR 
+				tag = KUW
+			}
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = Arab_focus_our_proud_nation
+		icon = GFX_focus_generic_home_defense
+		x = 20
+		y = 0
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = Arab_focus_maintain_the_status_quo
+		icon = GFX_focus_generic_monarchy_1
+		prerequisite = { focus = Arab_focus_our_proud_nation }
+		mutually_exclusive = { focus = Arab_focus_army_coup }
+		relative_position_id = Arab_focus_our_proud_nation
+		x = -5
+		y = 1
+		cost = 5
+
+		available = {
+			has_government = neutrality
+		}
+		
+		ai_will_do = {
+			factor = 10000
+		}
+
+		completion_reward = {
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.10
+			}
+		}
+	}
+
+	focus = {
+		id = Arab_focus_religious_propaganda
+		icon = GFX_focus_generic_religious_propaganda
+		prerequisite = { focus = Arab_focus_maintain_the_status_quo }
+		relative_position_id = Arab_focus_maintain_the_status_quo
+		x = 0
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_ideas = TUR_islamic_government
+		}
+	}
+
+	focus = {
+		id = Arab_focus_developp_royal_industry
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = Arab_focus_maintain_the_status_quo }
+		relative_position_id = Arab_focus_maintain_the_status_quo
+		x = -2
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = Arab_focus_ensure_army_loyalty
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = Arab_focus_religious_propaganda }
+		relative_position_id = Arab_focus_religious_propaganda
+		x = 0
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_ideas = Arab_loyal_military
+		}
+	}
+
+	focus = {
+		id = Arab_focus_build_new_supply_hubs
+		icon = GFX_focus_generic_supply_line
+		prerequisite = { focus = Arab_focus_developp_royal_industry }
+		relative_position_id = Arab_focus_developp_royal_industry
+		x = 0
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			capital_scope = {
+				save_event_target_as = arab_capital_state
+			}
+
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_capital = no
+				}
+				save_event_target_as = arab_new_hub_state
+				
+				add_building_construction = {
+					type = supply_node
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_supply_node = no
+					}
+				}
+			}
+
+			# Automatically builds a level 1 railway connecting the capital to the new supply hub
+			if = {
+				limit = {
+					has_event_target = arab_new_hub_state
+					has_event_target = arab_capital_state
+				}
+				build_railway = {
+					level = 1
+					build_only_on_allied = yes
+					start_state = event_target:arab_capital_state
+					target_state = event_target:arab_new_hub_state
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = Arab_focus_autonomy_to_the_tribes
+		icon = GFX_goal_generic_alliance
+		prerequisite = { focus = Arab_focus_ensure_army_loyalty }
+		relative_position_id = Arab_focus_ensure_army_loyalty
+		x = 0 
+		y = 2
+		cost = 6
+
+		cancel_if_invalid = yes
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_political_power = -10
+			country_event = Arab_events.1
+		}
+	}
+
+	focus = {
+		id = Arab_focus_a_true_oasis
+		icon = GFX_focus_generic_monarchy_2
+		prerequisite = { focus = Arab_focus_autonomy_to_the_tribes }
+		prerequisite = { focus = Arab_focus_build_new_supply_hubs }
+		relative_position_id = Arab_focus_autonomy_to_the_tribes
+		x = 0
+		y = 1
+		cost = 10
+
+		available = {
+			has_war = no
+		}
+
+		ai_will_do = {
+			factor = 1000
+		}
+
+		completion_reward = {
+			add_stability = 0.20
+			add_political_power = 50
+			country_event = Arab_events.2
+		}
+	}
+
+	focus = {
+		id = Arab_focus_army_coup
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = Arab_focus_our_proud_nation }
+		mutually_exclusive = { focus = Arab_focus_maintain_the_status_quo }
+		relative_position_id = Arab_focus_our_proud_nation
+		x = 10
+		y = 1
+		cost = 10
+
+		ai_will_do = {
+			factor = 1000
+		}
+
+		available = {
+			has_government = neutrality
+		}
+
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.30
+			}
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+			news_event = Arab_events.3
+		}
+	}
+
+	focus = {
+		id = Arab_focus_the_first_election
+		icon = GFX_focus_generic_vote
+		prerequisite = { focus = Arab_focus_army_coup }
+		relative_position_id = Arab_focus_army_coup
+		x = 0
+		y = 1
+		cost = 5
+
+		completion_reward = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+				election_frequency = 48
+			}
+
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.10
+			}
+			country_event = Arab_events.4
+		}
+	}
+
+	focus = {
+		id = Arab_focus_secular_liberalism
+		icon = GFX_goal_support_democracy
+		prerequisite = { focus = Arab_focus_the_first_election }
+		mutually_exclusive = { focus = Arab_focus_sharia_democracy }
+		relative_position_id = Arab_focus_the_first_election
+		x = -1
+		y = 1
+		cost = 5
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = unlocked_by_event_tt
+				always = no
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = Arab_secular_victory_tt
+			hidden_effect = {
+				add_ideas = Arab_secular_liberalism
+			}
+		}
+	}
+
+	focus = {
+		id = Arab_focus_sharia_democracy
+		icon = GFX_focus_PER_islamic_democracy
+		prerequisite = { focus = Arab_focus_the_first_election }
+		mutually_exclusive = { focus = Arab_focus_secular_liberalism }
+		relative_position_id = Arab_focus_the_first_election
+		x = 1
+		y = 1
+		cost = 5
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = unlocked_by_event_tt
+				always = no
+			}
+		}
+
+		completion_reward = {
+			add_ideas = Arab_sharia_democracy
+		}
+	}
+
+	focus = {
+		id = Arab_focus_islamic_education
+		icon = GFX_focus_AFG_education_reform
+		prerequisite = { focus = Arab_focus_sharia_democracy }
+		relative_position_id = Arab_focus_sharia_democracy
+		x = 0
+		y = 1
+		cost = 5
+
+		completion_reward = {
+			country_event = Arab_events.5
+			add_stability = 0.10
+		}
+	}
+
+	focus = {
+		id = Arab_focus_reform_the_legal_code
+		icon = GFX_focus_generic_treaty 
+		prerequisite = { focus = Arab_focus_islamic_education }
+		relative_position_id = Arab_focus_islamic_education
+		x = 0
+		y = 1
+		cost = 5
+
+		available = {
+			has_war = no 
+			has_civil_war = no 
+		}
+
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.20
+			country_event = Arab_events.6 
+		}
+	}
+
+	focus = {
+		id = Arab_focus_a_shining_democracy
+		icon = GFX_focus_ARG_defense_and_democracy
+		prerequisite = { focus = Arab_focus_reform_the_legal_code }
+		relative_position_id = Arab_focus_reform_the_legal_code
+		x = 0
+		y = 1
+		cost = 10
+
+		available = {
+			has_war = no 
+			has_government = democratic
+		}
+
+		completion_reward = {
+			add_ideas = Arab_a_shining_democracy 
+		}
+	}
+}
+
+
